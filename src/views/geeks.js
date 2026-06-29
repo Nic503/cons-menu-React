@@ -130,185 +130,177 @@ const GEEKS = (props) => {
             <h1 className="hero-title">CONS MENU</h1>
           </div>
           <p className="hero-subtitle">
-            GEEKBAR PULSE (15K puffs) 1-$25,  2-$50,  3-$65,  5-$90,  10-$150, 
-            50-$600,  100-$1,150
+            GEEKBAR PULSE (15K puffs) 1-$25,  2-$50,  3-$65
           </p>
         </div>
         <h1>ALL PRICES NEGOTIABLE </h1>
+        <div className="geeks-thq-image-wrapper-elm">
+          <img
+            alt="pastedImage"
+            src="/external/pastedimage-fugr-500w.png"
+            className="geeks-thq-pasted-image-elm"
+          />
+        </div>
       </section>
       <div className="geeks-thq-images-side-by-side-elm">
-        <img
-          alt="pastedImage"
-          src="/external/pastedimage-dtrk-400w.png"
-          className="geeks-thq-pasted-image-elm1"
-        />
-        <img
-          alt="pastedImage"
-          src="/external/pastedimage-gva-300h.png"
-          className="geeks-thq-pasted-image-elm2"
-        />
+        <p className="geeks-text3">
+          Geeks are unavailable currently. But VIHO TRX (50k) are in stock.
+        </p>
       </div>
       <section className="menu-items-list">
         <div className="menu-container">
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">StoneMintz</span>
+              <span className="section-content">VIHO TRX (50K)</span>
+            </div>
+          </div>
+          <div className="menu-item-row">
+            <div className="menu-item-info">
+              <span className="section-content">Banana taffy ice</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Pineapple Guava</span>
+              <span className="section-content">Blackberry blizzard</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Sour Apple Ice</span>
+              <span className="section-content">Blue razz ice</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Sour Blue Dust</span>
+              <span className="section-content">Blueberry muffin</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Blue Razz Ice</span>
+              <span className="section-content">Blueberry watermelon</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Black Cherry</span>
+              <span className="section-content">Cherry strazz</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">B-Burst</span>
+              <span className="section-content">Clear</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">White Gummy Ice</span>
+              <span className="section-content">Cola slurpee</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Watermelon Ice</span>
+              <span className="section-content">Cool mint</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Dragon Melon</span>
+              <span className="section-content">Grape ice</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Banana Ice</span>
+              <span className="section-content">Hawaiian Punch</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Frozen Strawberry</span>
+              <span className="section-content">Icy mint</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Frozen White Grape</span>
+              <span className="section-content">Lemon refresher</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Pink Lemonade</span>
+              <span className="section-content">Mango tango</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Juicy Peach Ice</span>
+              <span className="section-content">Miami mint</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Meta Moon</span>
+              <span className="section-content">Peachy peach</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Punch</span>
+              <span className="section-content">Pina coco</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Orange Mint Savers</span>
+              <span className="section-content">Sour apple ice</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Strawberry Savers</span>
+              <span className="section-content">Sour blue dust</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Wild Berry Savers</span>
+              <span className="section-content">Sour skittle</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Sour Strawberry</span>
+              <span className="section-content">Sour straws</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Sour Watermelon Drop</span>
+              <span className="section-content">Strawberry banana</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Sour Gush</span>
+              <span className="section-content">Strawmelon ice</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">BlackMintz</span>
+              <span className="section-content">Watermelon ice</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">FCUKING FAB</span>
-              <span className="page-status-in menu-stock-badge">In Stock</span>
-            </div>
-          </div>
-          <div className="menu-item-row">
-            <div className="menu-item-info">
-              <span className="section-content">Raspberry Watermelon</span>
-              <span className="page-status-in menu-stock-badge">In Stock</span>
-            </div>
-          </div>
-          <div className="menu-item-row">
-            <div className="menu-item-info">
-              <span className="section-content">Drop Sour Savers</span>
+              <span className="section-content">White gummy ice</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>

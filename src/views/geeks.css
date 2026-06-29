@@ -21,6 +21,17 @@
   border: 2px dashed rgba(120, 120, 120, 0.4);
 }
  
+.geeks-thq-image-wrapper-elm {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+.geeks-thq-pasted-image-elm {
+  display: block;
+}
+ 
 .geeks-thq-images-side-by-side-elm {
   gap: 20px;
   display: flex;
@@ -31,14 +42,11 @@
   justify-content: center;
 }
  
-.geeks-thq-pasted-image-elm1 {
-  width: 327px;
-  height: 247px;
-}
- 
-.geeks-thq-pasted-image-elm2 {
-  width: 287px;
-  height: 232px;
+.geeks-text3 {
+  color: white;
+  padding: 1rem;
+  font-size: 1.2rem;
+  text-align: center;
 }
  
 .geeks-container3 {
@@ -55,4 +63,25 @@
  
 .geeks-container7 {
   display: contents;
+}
+ 
+@media(max-width: 767px) {
+  .geeks-thq-pasted-image-elm {
+    width: 421px;
+    height: 324px;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .geeks-thq-pasted-image-elm {
+    width: 247px;
+    height: 203px;
+    display: block;
+  }
+  .geeks-text3 {
+    color: white;
+    padding: 1rem;
+    font-size: 1.2rem;
+    text-align: center;
+  }
 }

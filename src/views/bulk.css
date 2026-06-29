@@ -98,6 +98,11 @@
   padding-left: var(--spacing-xl);
 }
  
+.bulk-thq-thq-menu-price-elm1-elm6 {
+  margin-left: auto;
+  padding-left: var(--spacing-xl);
+}
+ 
 .bulk-container3 {
   position: relative;
 }
@@ -110,5 +115,12 @@
   .bulk-thq-pasted-image-elm {
     width: 348px;
     height: 306px;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .bulk-thq-thq-menu-price-elm1-elm4 {
+    margin-left: auto;
+    padding-left: var(--spacing-xl);
   }
 }

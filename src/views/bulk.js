@@ -107,10 +107,19 @@ const BULK = (props) => {
           </div>
           <div className="menu-item-row">
             <div className="menu-item-info">
-              <span className="section-content">Choices Lab 2G Dispo</span>
+              <span className="section-content">Envy 1g Screw On</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
             <span className="bulk-thq-thq-menu-price-elm1-elm2">
+              10-$120 50-$475 100-$875
+            </span>
+          </div>
+          <div className="menu-item-row">
+            <div className="menu-item-info">
+              <span className="section-content">Choices Lab 2G Dispo</span>
+              <span className="page-status-in menu-stock-badge">In Stock</span>
+            </div>
+            <span className="bulk-thq-thq-menu-price-elm1-elm3">
               10-$120 50-$500 100-$900
             </span>
           </div>
@@ -119,7 +128,7 @@ const BULK = (props) => {
               <span className="section-content">Geekbar Pulse</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
-            <span className="bulk-thq-thq-menu-price-elm1-elm3">
+            <span className="bulk-thq-thq-menu-price-elm1-elm4">
               5-$90 10-$150 50-$600 100-$1,150
             </span>
           </div>
@@ -128,7 +137,7 @@ const BULK = (props) => {
               <span className="section-content">Blueberry Gelato</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
-            <span className="bulk-thq-thq-menu-price-elm1-elm4">
+            <span className="bulk-thq-thq-menu-price-elm1-elm5">
               QP-$250 HP-$475
             </span>
           </div>
@@ -139,7 +148,7 @@ const BULK = (props) => {
               </span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
-            <span className="bulk-thq-thq-menu-price-elm1-elm5">
+            <span className="bulk-thq-thq-menu-price-elm1-elm6">
               QP-$350 HP-$650 P-$1,100
             </span>
           </div>

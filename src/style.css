@@ -1953,12 +1953,16 @@
 .header-hero {
   width: 100%;
   margin: 0 auto;
+  display: flex;
   padding: var(--spacing-4xl) var(--spacing-xl) var(--spacing-2xl);
   z-index: 1;
   overflow: hidden;
   position: relative;
   max-width: var(--content-max-width);
   text-align: center;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
 }
  
 .header-container {

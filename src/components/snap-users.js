@@ -55,11 +55,7 @@ const SnapUsers = (props) => {
               </span>
             </button>
           </div>
-          <div
-            id="snap-users-dropdown"
-            hidden="true"
-            className="snap-users-dropdown"
-          >
+          <div id="snap-users-dropdown" hidden className="snap-users-dropdown">
             <div className="snap-users-header">
               <h2 className="section-subtitle">Snap Users</h2>
             </div>

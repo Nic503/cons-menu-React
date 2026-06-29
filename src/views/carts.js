@@ -110,7 +110,7 @@ const CARTS = (props) => {
           className="carts-thq-pasted-image-elm2"
         />
       </div>
-      <section className="menu-items-list">
+      <section className="menu-items-list carts-thq-menu-items-list-elm">
         <div className="menu-container">
           <div className="menu-item-row">
             <div className="menu-item-info">
@@ -121,6 +121,12 @@ const CARTS = (props) => {
           <div className="menu-item-row">
             <div className="menu-item-info">
               <span className="section-content">Choices Lab 2G Dispo</span>
+              <span className="page-status-in menu-stock-badge">In Stock</span>
+            </div>
+          </div>
+          <div className="menu-item-row">
+            <div className="menu-item-info">
+              <span className="section-content">Envy 1g Screw On</span>
               <span className="page-status-in menu-stock-badge">In Stock</span>
             </div>
           </div>

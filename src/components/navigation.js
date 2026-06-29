@@ -141,7 +141,7 @@ const Navigation = (props) => {
               id="dropdown-menu"
               data-thq="thq-dropdown"
               data-dropdown="flower-menu"
-              data-dropdown-container
+              data-dropdown-container=""
               className="navigation-thq-dropdown-elm"
             >
               <ul

@@ -100,3 +100,9 @@
 .carts-container5 {
   display: contents;
 }
+ 
+@media(max-width: 479px) {
+  .carts-thq-menu-items-list-elm {
+    height: 251px;
+  }
+}
